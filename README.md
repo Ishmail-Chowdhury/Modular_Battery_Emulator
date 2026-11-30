@@ -1,2 +1,6 @@
 # Modular_Battery_Emulator
 Modular battery emulator for the development and functional testing of Battery Management Systems: the cell emulator
+
+## FAB1 prototype
+
+The [FAB1 fabrication and harness requirements](docs/PISA_FAB1_PROCESS.md) cover the single CVE and its eight-slot backplane. The updated KiCad 10 files include the closed copper/mask defects, corrected assembly population, thermal-via arrays and revised finished-hole targets. Review the remaining vendor and first-article conditions before committing to a build.

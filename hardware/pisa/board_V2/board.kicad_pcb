@@ -111,7 +111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2411071710_FOJAN-FRC0805F9100TS_C2930211.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -130,6 +130,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "FOJAN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56232e34-caaf-4a3f-a164-929f11f7858b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "FRC1812P000 TS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75c63149-bdb1-4731-aab5-f17f857544c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C2907555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62895b4f-f9d6-48a9-becb-4ade1ce8cabf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "546694fd-97d7-44ba-842b-35d3ae8dd1b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Required series jumper"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c21c06e-a5ef-4980-8d44-ca0b955c135c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -300,7 +360,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-2-5530843-0.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -319,6 +379,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b20d7d9-06aa-4ded-b45c-70b231c310d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "2-5530843-0"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a18c4053-cbc3-4d9e-8311-d83c6cbf8e8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24cecfde-c511-412d-b15f-a27db82f4670")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -434,7 +530,7 @@
 		(pad "1" thru_hole rect
 			(at -49.53 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+48V")
@@ -443,7 +539,7 @@
 		(pad "2" thru_hole circle
 			(at -49.53 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -452,7 +548,7 @@
 		(pad "3" thru_hole circle
 			(at -46.99 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_7)")
@@ -461,7 +557,7 @@
 		(pad "4" thru_hole circle
 			(at -46.99 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J8-Pin_2)")
@@ -470,7 +566,7 @@
 		(pad "5" thru_hole circle
 			(at -44.45 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_6)")
@@ -479,7 +575,7 @@
 		(pad "6" thru_hole circle
 			(at -44.45 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J8-Pin_3)")
@@ -488,7 +584,7 @@
 		(pad "7" thru_hole circle
 			(at -41.91 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_5)")
@@ -497,7 +593,7 @@
 		(pad "8" thru_hole circle
 			(at -41.91 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J8-Pin_4)")
@@ -506,7 +602,7 @@
 		(pad "9" thru_hole circle
 			(at -39.37 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_4)")
@@ -515,7 +611,7 @@
 		(pad "10" thru_hole circle
 			(at -39.37 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J8-Pin_5)")
@@ -524,7 +620,7 @@
 		(pad "11" thru_hole circle
 			(at -36.83 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_3)")
@@ -533,7 +629,7 @@
 		(pad "12" thru_hole circle
 			(at -36.83 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J8-Pin_6)")
@@ -542,7 +638,7 @@
 		(pad "13" thru_hole circle
 			(at -34.29 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_2)")
@@ -551,7 +647,7 @@
 		(pad "14" thru_hole circle
 			(at -34.29 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J8-Pin_7)")
@@ -560,7 +656,7 @@
 		(pad "15" thru_hole circle
 			(at -31.75 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_2)")
@@ -569,7 +665,7 @@
 		(pad "16" thru_hole circle
 			(at -31.75 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SW1")
@@ -578,7 +674,7 @@
 		(pad "17" thru_hole circle
 			(at -29.21 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_3)")
@@ -587,7 +683,7 @@
 		(pad "18" thru_hole circle
 			(at -29.21 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SW2")
@@ -596,7 +692,7 @@
 		(pad "19" thru_hole circle
 			(at -26.67 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_4)")
@@ -605,7 +701,7 @@
 		(pad "20" thru_hole circle
 			(at -26.67 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SW3")
@@ -614,7 +710,7 @@
 		(pad "21" thru_hole circle
 			(at -24.13 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_5)")
@@ -623,7 +719,7 @@
 		(pad "22" thru_hole circle
 			(at -24.13 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SW4")
@@ -632,7 +728,7 @@
 		(pad "23" thru_hole circle
 			(at -21.59 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_6)")
@@ -641,7 +737,7 @@
 		(pad "24" thru_hole circle
 			(at -21.59 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SWgnd")
@@ -650,7 +746,7 @@
 		(pad "25" thru_hole circle
 			(at -19.05 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_7)")
@@ -659,7 +755,7 @@
 		(pad "26" thru_hole circle
 			(at -19.05 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MUX_A0")
@@ -668,7 +764,7 @@
 		(pad "27" thru_hole circle
 			(at -16.51 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_8)")
@@ -677,7 +773,7 @@
 		(pad "28" thru_hole circle
 			(at -16.51 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MUX_A1")
@@ -686,7 +782,7 @@
 		(pad "29" thru_hole circle
 			(at -13.97 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux6-Pin_9)")
@@ -695,7 +791,7 @@
 		(pad "30" thru_hole circle
 			(at -13.97 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MUX_A2")
@@ -704,7 +800,7 @@
 		(pad "31" thru_hole circle
 			(at -11.43 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus9")
@@ -713,7 +809,7 @@
 		(pad "32" thru_hole circle
 			(at -11.43 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus10")
@@ -722,7 +818,7 @@
 		(pad "33" thru_hole circle
 			(at -8.89 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/FPGA_MISO")
@@ -731,7 +827,7 @@
 		(pad "34" thru_hole circle
 			(at -8.89 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus8")
@@ -740,7 +836,7 @@
 		(pad "35" thru_hole circle
 			(at -6.35 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus5")
@@ -749,7 +845,7 @@
 		(pad "36" thru_hole circle
 			(at -6.35 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus6")
@@ -758,7 +854,7 @@
 		(pad "37" thru_hole circle
 			(at -3.81 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus3")
@@ -767,7 +863,7 @@
 		(pad "38" thru_hole circle
 			(at -3.81 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus4")
@@ -776,7 +872,7 @@
 		(pad "39" thru_hole circle
 			(at -1.27 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus1")
@@ -785,7 +881,7 @@
 		(pad "40" thru_hole circle
 			(at -1.27 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus2")
@@ -794,7 +890,7 @@
 		(pad "41" thru_hole circle
 			(at 1.27 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s4")
@@ -803,7 +899,7 @@
 		(pad "42" thru_hole circle
 			(at 1.27 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C1_s1")
@@ -812,7 +908,7 @@
 		(pad "43" thru_hole circle
 			(at 3.81 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s3")
@@ -821,7 +917,7 @@
 		(pad "44" thru_hole circle
 			(at 3.81 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C1_s2")
@@ -830,7 +926,7 @@
 		(pad "45" thru_hole circle
 			(at 6.35 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s2")
@@ -839,7 +935,7 @@
 		(pad "46" thru_hole circle
 			(at 6.35 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C1_s3")
@@ -848,7 +944,7 @@
 		(pad "47" thru_hole circle
 			(at 8.89 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s1")
@@ -857,7 +953,7 @@
 		(pad "48" thru_hole circle
 			(at 8.89 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C1_s4")
@@ -866,7 +962,7 @@
 		(pad "49" thru_hole circle
 			(at 11.43 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Curr1_s4")
@@ -875,7 +971,7 @@
 		(pad "50" thru_hole circle
 			(at 11.43 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C2_s1")
@@ -884,7 +980,7 @@
 		(pad "51" thru_hole circle
 			(at 13.97 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Curr1_s3")
@@ -893,7 +989,7 @@
 		(pad "52" thru_hole circle
 			(at 13.97 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C2_s2")
@@ -902,7 +998,7 @@
 		(pad "53" thru_hole circle
 			(at 16.51 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Curr_s2")
@@ -911,7 +1007,7 @@
 		(pad "54" thru_hole circle
 			(at 16.51 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C2_s3")
@@ -920,7 +1016,7 @@
 		(pad "55" thru_hole circle
 			(at 19.05 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Curr_s1")
@@ -929,7 +1025,7 @@
 		(pad "56" thru_hole circle
 			(at 19.05 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C2_s4")
@@ -938,7 +1034,7 @@
 		(pad "57" thru_hole circle
 			(at 21.59 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C8_s4")
@@ -947,7 +1043,7 @@
 		(pad "58" thru_hole circle
 			(at 21.59 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C3_s1")
@@ -956,7 +1052,7 @@
 		(pad "59" thru_hole circle
 			(at 24.13 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C8_s3")
@@ -965,7 +1061,7 @@
 		(pad "60" thru_hole circle
 			(at 24.13 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C3_s2")
@@ -974,7 +1070,7 @@
 		(pad "61" thru_hole circle
 			(at 26.67 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C8_s2")
@@ -983,7 +1079,7 @@
 		(pad "62" thru_hole circle
 			(at 26.67 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C3_s3")
@@ -992,7 +1088,7 @@
 		(pad "63" thru_hole circle
 			(at 29.21 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C8_s1")
@@ -1001,7 +1097,7 @@
 		(pad "64" thru_hole circle
 			(at 29.21 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C3_s4")
@@ -1010,7 +1106,7 @@
 		(pad "65" thru_hole circle
 			(at 31.75 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C7_s4")
@@ -1019,7 +1115,7 @@
 		(pad "66" thru_hole circle
 			(at 31.75 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C4_s1")
@@ -1028,7 +1124,7 @@
 		(pad "67" thru_hole circle
 			(at 34.29 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C7_s3")
@@ -1037,7 +1133,7 @@
 		(pad "68" thru_hole circle
 			(at 34.29 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C4_s2")
@@ -1046,7 +1142,7 @@
 		(pad "69" thru_hole circle
 			(at 36.83 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C7_s2")
@@ -1055,7 +1151,7 @@
 		(pad "70" thru_hole circle
 			(at 36.83 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C4_s3")
@@ -1064,7 +1160,7 @@
 		(pad "71" thru_hole circle
 			(at 39.37 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C7_s1")
@@ -1073,7 +1169,7 @@
 		(pad "72" thru_hole circle
 			(at 39.37 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C4_s4")
@@ -1082,7 +1178,7 @@
 		(pad "73" thru_hole circle
 			(at 41.91 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C6_s4")
@@ -1091,7 +1187,7 @@
 		(pad "74" thru_hole circle
 			(at 41.91 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C5_s1")
@@ -1100,7 +1196,7 @@
 		(pad "75" thru_hole circle
 			(at 44.45 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C6_s3")
@@ -1109,7 +1205,7 @@
 		(pad "76" thru_hole circle
 			(at 44.45 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C5_s2")
@@ -1118,7 +1214,7 @@
 		(pad "77" thru_hole circle
 			(at 46.99 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C6_s2")
@@ -1127,7 +1223,7 @@
 		(pad "78" thru_hole circle
 			(at 46.99 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C5_s3")
@@ -1136,7 +1232,7 @@
 		(pad "79" thru_hole circle
 			(at 49.53 -2.3876 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C6_s1")
@@ -1145,7 +1241,7 @@
 		(pad "80" thru_hole circle
 			(at 49.53 2.4634 90)
 			(size 1.65 1.65)
-			(drill 1.1)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/C5_s4")
@@ -1190,7 +1286,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-5-5530843-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1209,6 +1305,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5ff53d3-0c01-4e51-9ee0-fc9ec4d908d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "5-5530843-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4ac8592-09db-418b-b9fd-ed9da2dbf4e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C4801357"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "efd954bb-ad50-45ad-b2f5-4739eebfe4f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5d7e4eb-6510-4bd3-9cca-ca8e6bb6a180")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1324,7 +1468,7 @@
 		(pad "1" thru_hole rect
 			(at -20.32 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T4_gnd")
@@ -1333,7 +1477,7 @@
 		(pad "2" thru_hole circle
 			(at -20.32 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T5_s")
@@ -1342,7 +1486,7 @@
 		(pad "3" thru_hole circle
 			(at -17.78 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T4_s")
@@ -1351,7 +1495,7 @@
 		(pad "4" thru_hole circle
 			(at -17.78 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T5_gnd")
@@ -1360,7 +1504,7 @@
 		(pad "5" thru_hole circle
 			(at -15.24 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T3_gnd")
@@ -1369,7 +1513,7 @@
 		(pad "6" thru_hole circle
 			(at -15.24 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T6_s")
@@ -1378,7 +1522,7 @@
 		(pad "7" thru_hole circle
 			(at -12.7 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T3_s")
@@ -1387,7 +1531,7 @@
 		(pad "8" thru_hole circle
 			(at -12.7 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T6_gnd")
@@ -1396,7 +1540,7 @@
 		(pad "9" thru_hole circle
 			(at -10.16 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T2_gnd")
@@ -1405,7 +1549,7 @@
 		(pad "10" thru_hole circle
 			(at -10.16 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T7_s")
@@ -1414,7 +1558,7 @@
 		(pad "11" thru_hole circle
 			(at -7.62 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T2_s")
@@ -1423,7 +1567,7 @@
 		(pad "12" thru_hole circle
 			(at -7.62 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T7_gnd")
@@ -1432,7 +1576,7 @@
 		(pad "13" thru_hole circle
 			(at -5.08 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T1_gnd")
@@ -1441,7 +1585,7 @@
 		(pad "14" thru_hole circle
 			(at -5.08 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T8_s")
@@ -1450,7 +1594,7 @@
 		(pad "15" thru_hole circle
 			(at -2.54 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T1_s")
@@ -1459,7 +1603,7 @@
 		(pad "16" thru_hole circle
 			(at -2.54 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T8_gnd")
@@ -1468,7 +1612,7 @@
 		(pad "17" thru_hole circle
 			(at 0 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+48V")
@@ -1477,7 +1621,7 @@
 		(pad "18" thru_hole circle
 			(at 0 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -1486,7 +1630,7 @@
 		(pad "19" thru_hole circle
 			(at 2.54 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus9")
@@ -1495,7 +1639,7 @@
 		(pad "20" thru_hole circle
 			(at 2.54 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus10")
@@ -1504,7 +1648,7 @@
 		(pad "21" thru_hole circle
 			(at 5.08 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus7")
@@ -1513,7 +1657,7 @@
 		(pad "22" thru_hole circle
 			(at 5.08 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus8")
@@ -1522,7 +1666,7 @@
 		(pad "23" thru_hole circle
 			(at 7.62 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus5")
@@ -1531,7 +1675,7 @@
 		(pad "24" thru_hole circle
 			(at 7.62 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus6")
@@ -1540,7 +1684,7 @@
 		(pad "25" thru_hole circle
 			(at 10.16 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus3")
@@ -1549,7 +1693,7 @@
 		(pad "26" thru_hole circle
 			(at 10.16 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus4")
@@ -1558,7 +1702,7 @@
 		(pad "27" thru_hole circle
 			(at 12.7 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus1")
@@ -1567,7 +1711,7 @@
 		(pad "28" thru_hole circle
 			(at 12.7 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/Bus2")
@@ -1576,7 +1720,7 @@
 		(pad "29" thru_hole circle
 			(at 15.24 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux22-Pin_1)")
@@ -1585,7 +1729,7 @@
 		(pad "30" thru_hole circle
 			(at 15.24 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Aux21-Pin_1)")
@@ -1594,7 +1738,7 @@
 		(pad "31" thru_hole circle
 			(at 17.78 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s3")
@@ -1603,7 +1747,7 @@
 		(pad "32" thru_hole circle
 			(at 17.78 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s4")
@@ -1612,7 +1756,7 @@
 		(pad "33" thru_hole circle
 			(at 20.32 -2.413 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s1")
@@ -1621,7 +1765,7 @@
 		(pad "34" thru_hole circle
 			(at 20.32 2.4384 90)
 			(size 1.65 1.65)
-			(drill 1.092)
+			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/T_s2")
@@ -1668,7 +1812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2411071710_FOJAN-FRC0805F9100TS_C2930211.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1687,6 +1831,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "FOJAN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d7250aa-18c7-42d4-ad91-dd66681f19c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "FRC1812P000 TS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b478c53e-d5f0-453b-a3eb-67e8418e3c35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C2907555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86e2594c-660d-48d6-866f-4a87d51f69ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65ce3b0e-62f2-4a4d-8368-ce3116cb35f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Required series jumper"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fe15902-ea35-4cd0-9ba0-f7372f341885")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1859,7 +2063,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1878,6 +2082,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a463bf9-178f-491f-b265-58ee18e645e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59522069-5a53-4056-8176-97932a1d4f61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4298c90c-de63-4c72-9254-c44ca231cfab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63db7954-ef18-4af4-91bb-347e85b5f16f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2050,7 +2302,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2072,8 +2324,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35502e95-06ef-4b9c-87f0-b64e8e3138d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000062469152")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -2285,7 +2549,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2307,8 +2571,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ad736fe-c171-427b-a0d8-892f55a6b3b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-00006246913f")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -2520,7 +2796,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2542,8 +2818,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1ba34a0-1ee9-4ecd-a7ef-4be59157dfd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000062484ba8")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -2755,7 +3043,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2777,8 +3065,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7ac1251-ca52-462e-99a5-847e712d6898")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000062484b9e")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -2990,7 +3290,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3012,8 +3312,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b2adab7-cb03-472e-bee8-1602bd733b67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000062ba2efa")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 24.19)
@@ -3297,7 +3609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3319,8 +3631,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1aba81b7-0fd6-45c8-b119-df5546bb0f75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624a64ae")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -3532,7 +3856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3554,8 +3878,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72963b8d-381a-45f5-811c-2dad7ea88acb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624c4886")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -3767,7 +4103,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3789,8 +4125,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "715d959d-8a55-4bce-abf3-7b6f9b2d7348")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624c487c")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -4002,7 +4350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4024,8 +4372,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a9b363f-eab8-4ab9-8092-d64e12366d18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624d5f06")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -4237,7 +4597,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4259,8 +4619,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43b7add0-d698-4911-bd81-bb388f256d36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624d5efc")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -4472,7 +4844,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4494,8 +4866,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2bbc62e-c1ac-475e-acc9-6ccd6c40a8a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624e99f8")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -4707,7 +5091,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4729,8 +5113,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a362096-d6fd-41cd-b531-88bd48d5b7aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624e99ee")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -4942,7 +5338,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4964,8 +5360,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45955bf7-0668-4ed7-9062-d47d160b5b3a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624ffcd2")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -5177,7 +5585,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5199,8 +5607,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d99b2489-83fb-414d-8d1c-bc297ed38515")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-00006279f58d")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 6.41)
@@ -5421,7 +5841,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5443,8 +5863,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a37f8a29-e023-48f7-be2c-3602fd437342")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000627a2cbe")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -5665,7 +6097,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5687,8 +6119,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0744051-3b77-40c3-bba0-c2173ffa92bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000627d00cb")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -5889,7 +6333,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/989799.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5908,6 +6352,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Ningbo Xinlaiya Elec."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d53b614-8bc0-4ee0-bb60-7c8c4c580237")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "XY308-2.54-8P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8028bfc4-a6d3-4b3e-85fc-134e6455fc74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C915917"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2886906-6722-4036-bd75-f4fd0a4939bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84633597-4e6a-4317-8989-c2f22daf2057")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Bench fit only: use local y=5.08 mm row and leave y=0 row empty"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0781c26-f63c-4902-b93c-9ea78e2aaeb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6177,7 +6681,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/989799.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6196,6 +6700,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Ningbo Xinlaiya Elec."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bed6978f-0fff-4280-aeb1-651c91f5d0d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "XY308-2.54-8P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4ea125b-29a5-429a-a906-33ed940dd9f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C915917"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07a79569-77fb-4c49-a720-17a41bec1ed7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "829d2cb5-054f-40f9-aa00-3cd6b7684ce3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Bench fit only: use local y=5.08 mm row and leave y=0 row empty"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed8f77c1-e80a-4cb5-b671-f615c91d3688")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6467,7 +7031,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6489,8 +7053,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfadb340-da0d-4757-bc8d-51f4747daa0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624a64b8")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -6702,7 +7278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2411071710_FOJAN-FRC0805F9100TS_C2930211.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6721,6 +7297,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "FOJAN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c594c25a-c58f-43a6-81f1-70d3d67b4de2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "FRC1812P000 TS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acce0c07-586e-4c70-be71-8e3f4d457eb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C2907555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dca2e942-31d1-4243-9fd4-f4a76711eb7f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edc9e414-8268-437e-9ad5-85a6bc22e7d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Required series jumper"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cc09090-a417-4c6d-bdeb-48dd9b0a476b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6891,7 +7527,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -6910,6 +7546,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b30fc381-a8f5-4a0c-966f-21780308f21f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e85b696-0446-49cc-ad05-f867128ab840")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34945022-72c7-4802-ab1c-1e3780c02b34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27329e48-5915-4f8d-9098-d34bb4f2db8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "079f3e10-51e8-40a7-9dc7-b31ebd6d7e0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7009,7 +7705,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0 270)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+48V")
@@ -7018,7 +7714,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0 270)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -7065,7 +7761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -7084,6 +7780,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "026b5f7e-69db-471e-8026-2d4c10a78499")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4391adc7-88c5-4f1c-a8c3-cdcec03bfe95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1226ed9-f8d8-454d-ace5-9865bbdad4a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f1e8680-d1ff-47fe-8688-f931b47443cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7255,7 +7999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7274,6 +8018,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66ad08df-59d2-441a-9e7e-633702a9546f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5320bce-1464-4cf2-a504-cc7403fe90e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bab3062-2877-4906-bcc8-da0d9c86cc1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8054,7 +8834,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8073,6 +8853,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97018bf7-935f-4c30-b05c-ba1af40069fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "569e517d-f201-496b-a409-de5dabc7bb05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41f2064a-6939-4ea9-a51c-00ea79ccb67c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8853,7 +9669,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8872,6 +9688,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6aa49c5f-fcd7-4ee3-ab27-b373374c5877")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e20bfcb0-e080-403f-b6a5-47b3a2f74e70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "feba81ac-2e50-4f89-a66c-09ef346f269e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9652,7 +10504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9671,6 +10523,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83973cf1-dd32-4732-93c0-b96ab23fd1a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b306ac30-21fb-419d-a3c5-7cab88a085ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be6f1b55-5dfa-4d19-9319-4fb8c9000314")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10451,7 +11339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10470,6 +11358,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b094d380-f0dd-405c-bcab-601360adbf4b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b69a038-701d-43db-8dd2-8586cdda8394")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d197e83-ee32-4dad-a270-2126c9e502f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11250,7 +12174,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11269,6 +12193,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e2a841b-16cb-487e-84bb-c63a2cace521")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f740a978-e687-4223-a31f-87a970f3f7a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a2dbc33-2368-4a6e-9c98-d8ef4fe6de0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12049,7 +13009,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12068,6 +13028,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01ad266e-8828-49f7-81ce-2af305cb3fcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20280a53-7265-4087-9c20-dffa663b1399")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc1b1ccd-0533-47d6-b7c5-60bb316bc249")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12849,7 +13845,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/supsic/19/06/GAQY215G1S.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12868,6 +13864,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "SUPSiC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2722f07c-82f7-4fce-86c5-54913914841b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "GAQY215G1S"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5ce0180-9be0-4f97-b4b9-15892af1e39d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C22385004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42b4b64a-1350-459b-ac83-535062aa181f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6ee61d3-236a-4889-bb26-0644576ee2e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Datasheet land pattern. Current-limit LED drive off board if J13 is used."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c4aae9d-464f-48eb-96ed-12af5d593230")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13063,7 +14119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/supsic/19/06/GAQY215G1S.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13082,6 +14138,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "SUPSiC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e96f02f-9e4a-4147-ab73-27400bcbd19c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "GAQY215G1S"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b006f3f1-0afc-4d97-81db-e6c7f7cb0d8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C22385004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e923df08-b3f3-40b8-aca7-e593cf10d520")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "120f9592-d980-4548-aed6-53f773ce6557")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Datasheet land pattern. Current-limit LED drive off board if J13 is used."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d162be18-4ffc-4b38-bcff-b1a67314290e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13277,7 +14393,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/supsic/19/06/GAQY215G1S.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13296,6 +14412,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "SUPSiC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5484475-beb8-4828-9ca7-1e252f175116")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "GAQY215G1S"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8bb43064-f759-48d2-bd65-9c5969c17be0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C22385004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a293cfd-4c83-42ef-90b3-a985a727a513")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f38784d-d344-4e00-a146-7a7413662616")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Datasheet land pattern. Current-limit LED drive off board if J13 is used."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00591ab4-e7ea-4b04-8300-402f732769ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13491,7 +14667,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://uploadcdn.oneyac.com/attachments/files/brand_pdf/supsic/19/06/GAQY215G1S.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13510,6 +14686,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "SUPSiC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72574389-7ac3-4b1d-9240-e640fdf269ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "GAQY215G1S"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c79f5a72-842b-467a-8eb1-f3ffa87811ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C22385004"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8c0777d-bcfd-4a3f-8440-1dcbb34fedf9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae3c07b3-50ff-44c5-9fc4-d0ab27c1c4a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Datasheet land pattern. Current-limit LED drive off board if J13 is used."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf50628f-fdaf-46a4-9128-2483b65504a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13705,7 +14941,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13724,6 +14960,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5ed814f-da35-4971-94e4-bd27580d476f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7452ccb9-017d-49be-b9dd-0a0d64642267")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f0f3cec-9a04-4c09-9ffd-ac8ae8d8bd96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5963ddd-5816-4e98-b9f9-45daaf69e864")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13896,7 +15180,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -13915,6 +15199,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "833ddc23-265d-419b-864a-220dca90caaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "468391bc-6e29-424f-8c5f-04c91d4ebce3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb2321b3-c2ae-4b7b-ae50-a1e03c39abf6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c9440d1-3144-4658-85dc-065ce8cc235a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14085,7 +15417,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/989799.html"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14104,6 +15436,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Ningbo Xinlaiya Elec."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "789fea3f-7d6a-41eb-8eec-03858b2c1ed5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "XY308-2.54-8P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcc27486-12dd-4b77-8e1a-bc9be99c590c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C915917"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39b2d7f6-d31c-4fb5-b55d-244b05df9046")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9df689e-a68b-4a89-8978-81e59e9abf7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Bench fit only: use local y=5.08 mm row and leave y=0 row empty"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8318bd1-8af6-4fbc-bb81-8f14f9fa60ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14373,7 +15765,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/989799.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14392,6 +15784,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Ningbo Xinlaiya Elec."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68dc25d7-95de-455d-ae0a-4d229c1b519d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "XY308-2.54-8P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1b2c8e0-9635-4d58-b640-07437e04f7a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C915917"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cb6781f-8945-4295-a3ca-ff63545cb5a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b24bb686-0829-4adf-958a-e8f0ca7e5fdb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Bench fit only: use local y=5.08 mm row and leave y=0 row empty"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "924f4b4d-b1d6-44e9-bbee-7575edf3dfe7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14661,7 +16113,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14680,6 +16132,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c510e3a2-56d1-4646-87a7-c865c7633bf5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2890f3c9-2412-49ef-a036-17c36cdba692")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1321d8ce-33ee-43a0-9cd1-554f383f4ae0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7951820b-7938-4087-8227-2f35cfa8927f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e87942f5-c1df-49f0-a786-912d0f6318ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14779,7 +16291,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J11-Pin_1)")
@@ -14788,7 +16300,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J11-Pin_2)")
@@ -14833,7 +16345,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14852,6 +16364,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6013635-94c0-4478-bc08-5ad1f8cfb7aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4c46f40-8ed1-439b-ada4-00af796a8b9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "607b56ae-358b-4d18-995b-75dbb507da95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "187c8bcb-8158-43d5-9b0c-34e9e4db3251")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Listed for assembly. No current output with I1 empty."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f48e9e7-2864-4030-844f-a8c5c66a12ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14951,7 +16523,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J12-Pin_1)")
@@ -14960,7 +16532,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J12-Pin_2)")
@@ -15007,7 +16579,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2411071710_FOJAN-FRC0805F9100TS_C2930211.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15026,6 +16598,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "FOJAN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9aa36db2-b440-44fe-be7b-79dc9286c5c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "FRC1812P000 TS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f4e3d24-c68e-46cf-b427-a1facd4ffdc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C2907555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7c23b8b-46b2-4f5f-8276-5418596e6ca0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92051c84-afd4-4da3-b004-910860023c98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Required series jumper"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23cdf60b-e197-477b-b3d8-1ef8435f7c93")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15198,7 +16830,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15217,6 +16849,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f75b2d72-58e1-403b-b83a-a19c172966a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ebcf16b-ccab-48e5-952f-467638840aca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ca2b8aa-339a-4182-a505-50be823f873a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1826d28-55fb-47be-9508-01f3a1c034ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15389,7 +17069,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -15408,6 +17088,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6870021f-d4b4-49e9-8008-7d4f90ad2f14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d24474a1-b943-4d7e-acd8-65ddc052f3e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f31b574-6024-42e1-89b9-f9c513c14ade")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a43b5b90-d881-4e3a-802b-53a645b7c3c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15580,7 +17308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2411071710_FOJAN-FRC0805F9100TS_C2930211.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15599,6 +17327,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "FOJAN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7d6c544-568b-4f55-ba9c-a92307657613")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "FRC1812P000 TS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7f9bc9b-e593-4ee0-88c1-7cb09c006148")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C2907555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b45b65b-c3a8-4d76-8010-1e029927961a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "260b9302-d5ec-489e-b555-5e1530d1ebfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Required series jumper"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4059feaa-a828-4851-a206-57e199bf8938")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15771,7 +17559,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15790,6 +17578,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb627a60-b9de-43e1-8cd6-62f85362b098")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a8f70b8-945a-483c-a4c5-daba8633c321")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2b29bf4-c96d-42a2-ab88-5264bbf7c889")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "996e002b-a55a-4772-bac4-11d6240cc24c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15962,7 +17798,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15984,8 +17820,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3759028c-0770-4ba2-bbc4-e730422c9552")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624b40d2")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.33 3.87)
@@ -16197,7 +18045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16219,8 +18067,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0761b9c3-5bcc-4123-a16c-fa7c84a7fdef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624b40c8")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -16431,7 +18291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16450,6 +18310,42 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "551dd7a1-6d87-42f7-9480-44240e186375")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1351c6c-6e06-4e69-b320-145c78736570")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95fc79f1-3772-4325-aa9c-7128f2ee7a14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17219,7 +19115,7 @@
 				)
 			)
 		)
-		(property "Value" "Curr conn"
+		(property "Value" "Curr conn (DNM)"
 			(at -0.2 -5.2 90)
 			(layer "F.Fab")
 			(uuid "f08487d1-e54e-4f51-ab13-cb403409c358")
@@ -17230,7 +19126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/en/product-1761426-3.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17252,8 +19148,56 @@
 				)
 			)
 		)
+		(property "Man" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b1dc01d-994c-49ad-a5cb-1f6bb335a444")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "1761426-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77732363-54a1-467b-998e-d2ffa1240bba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5b823f6-b30c-4f56-81c3-499545b1f079")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Leave socket empty for the CVE-only build"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2768598c-af5e-4eb2-9145-1a38535b33e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-000062323575")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.778 -5.588)
@@ -18028,7 +19972,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18047,6 +19991,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9984d323-7b90-4d22-b43f-7fea6e49cd42")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "500456cd-73fa-4655-9e67-674f2a6ae6c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20f95572-7909-4ac4-b614-f282bc7c25c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "712527ef-6f3d-4506-95a0-eb385525d3ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41cbb6b6-3613-4ae0-9e4d-4eaeb33c7a2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18146,7 +20150,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J7-Pin_1)")
@@ -18155,7 +20159,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J7-Pin_2)")
@@ -18200,7 +20204,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18219,6 +20223,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b49be927-f7fd-44b6-b83b-14cf6629bd5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54490446-4256-41c8-aeca-f03e69d3d031")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db2eb40e-c177-4ae6-b490-4a4938a0a323")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93b3f7a7-f1b2-4590-bda1-4392219e2d8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40b04391-f44c-401b-8c81-b1145ba20046")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18318,7 +20382,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J6-Pin_1)")
@@ -18327,7 +20391,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J6-Pin_2)")
@@ -18372,7 +20436,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18391,6 +20455,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "229c9233-75ac-40cc-bd56-ce8821409672")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2b9c228-a252-4369-835e-c0885510eeef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe4e7748-e5a1-4acf-bf8d-f9ea82a1d18d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4025dc5b-acf1-41ca-9b64-1ad2fdb87408")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9727842-5bdc-434e-8131-7ea398ac99a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18490,7 +20614,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J4-Pin_1)")
@@ -18499,7 +20623,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J4-Pin_2)")
@@ -18544,7 +20668,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18563,6 +20687,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9722e5bb-fe2b-4039-b97a-9ee333072de6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2449263-9f72-4398-b475-0254ca91ef1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5d6bbcd-98e7-43c4-a561-333cff22d45e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7dcf687-522c-4354-98fa-c65490b94e35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96066b47-ea49-4773-a5e6-21f94af5c735")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18662,7 +20846,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J3-Pin_1)")
@@ -18671,7 +20855,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J3-Pin_2)")
@@ -18716,7 +20900,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18735,6 +20919,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ded6e94a-5f12-4dbc-abc7-f605e6020f0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c349f4f7-77ac-4212-b185-fcd255fab52f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "183a3ffe-745f-4a9e-b542-b4c004b80c25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff470ba7-88ad-4ab1-86fd-f28ee6627ed7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98d1ba74-1076-4707-b4ab-f70673c430e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18834,7 +21078,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J2-Pin_1)")
@@ -18843,7 +21087,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J2-Pin_2)")
@@ -18888,7 +21132,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18907,6 +21151,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7219404f-24b0-4660-9a3a-8d49b4a396c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ccaaf9ed-c91c-4d79-acb8-bcef5169c175")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bd51bf5-2a72-4312-847b-0a76ace6a34b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "323db5d7-a001-459d-8303-2d97a927faad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cad57e95-c2b9-4b1a-a015-6bed7249d504")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19006,7 +21310,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J9-Pin_1)")
@@ -19015,7 +21319,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J9-Pin_2)")
@@ -19060,7 +21364,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.cxkefa.com/kf301-50"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19079,6 +21383,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Cixi Kefa Elec"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e18893ae-8418-4a1e-9335-f58b55de2328")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "KF301-5.0-2P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2955171-82d9-4220-83d2-0118d1a25562")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C474881"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "baa7ef27-cecf-4684-b9de-ad5d86584379")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cefe3ca-6dc6-465f-a841-a63edcceb495")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Check wire entry and finished hole fit on the first board"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97443777-f2f4-48b3-b27f-795e6b5b1600")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19178,7 +21542,7 @@
 		(pad "1" thru_hole circle
 			(at -2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J10-Pin_1)")
@@ -19187,7 +21551,7 @@
 		(pad "2" thru_hole circle
 			(at 2.5 0)
 			(size 3.5 3.5)
-			(drill 1.3)
+			(drill 1.25)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J10-Pin_2)")
@@ -19234,7 +21598,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2411071710_FOJAN-FRC0805F9100TS_C2930211.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -19253,6 +21617,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "FOJAN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a44202c7-6a97-4987-adb3-c4bc3ae11d9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "FRC1812P000 TS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0900aaf6-3664-40c3-9a23-5f813501c463")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C2907555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d05e0ce-4b0b-4635-afcc-0c359363f97d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ead3b65-8ce5-4ebc-a510-256c7f8fcd6c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Required series jumper"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9749301d-1157-40cf-bf20-61cc1208bac5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19425,7 +21849,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2411071710_FOJAN-FRC0805F9100TS_C2930211.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -19444,6 +21868,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "FOJAN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecb0944d-850d-4c41-b985-8f055ee301ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "FRC1812P000 TS"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82edf77c-3079-426d-ab0d-4fcf1edae8d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C2907555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70df2d1c-d854-4394-991e-ad2e83cf4a2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fa40e4f-2b01-4edb-be89-174ab26a9100")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Required series jumper"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b73bb08b-1b9f-4639-9a88-40d9d76d61f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19614,7 +22098,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://item.szlcsc.com/989799.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19633,6 +22117,66 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "Ningbo Xinlaiya Elec."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edb43161-7137-48c2-8abb-a730dac70b20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "XY308-2.54-8P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0330838-50f9-4660-87c9-638eb23bd629")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C915917"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc0d1c2b-b6bb-4692-aa46-52d59d4404e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1bd4ce5-1df5-4279-8961-e51d75c644b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Assembly" "Bench fit only: use local y=5.08 mm row and leave y=0 row empty"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91f11436-57a8-48cc-b645-994a46f4a218")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19904,7 +22448,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -19923,6 +22467,54 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Man" "UNI-ROYAL(Uniroyal Elec)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "318f410f-9ac8-45c6-84c0-2feb7bd5216d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "PN" "0805W8F0000T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b09f115-90e5-4945-b3bb-0035772e7a26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "C17477"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "869dfd66-fe48-4b3d-b8b3-a922a74bb320")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Population" "FIT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2da36ca8-23db-43b3-9ee3-fa77014e8a47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -20095,7 +22687,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20117,8 +22709,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e304dc7-5fb5-4350-962f-136b4f216b43")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000624ffcc8")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -20330,7 +22934,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20352,8 +22956,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6d766a8-94ce-4368-811b-262e9506c17b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000627d1431")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
@@ -20556,7 +23172,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20651,7 +23267,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20746,7 +23362,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20841,7 +23457,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20936,7 +23552,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21031,7 +23647,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21126,7 +23742,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21221,7 +23837,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21316,7 +23932,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21411,7 +24027,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21506,7 +24122,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21601,7 +24217,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21719,7 +24335,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000626bbd23")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -23098,7 +25714,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000626bc096")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -25370,7 +27986,7 @@
 			)
 		)
 		(path "/00000000-0000-0000-0000-0000626bd64e")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -27342,7 +29958,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27364,8 +29980,20 @@
 				)
 			)
 		)
+		(property "Population" "DNM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78be68d1-ed6b-4507-ba46-03b9eb053857")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/00000000-0000-0000-0000-0000629e4f2f")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -24.19)
@@ -29868,60 +32496,6 @@
 		(uuid "00000000-0000-0000-0000-0000624ec932")
 	)
 	(via
-		(at 88.2 174.1)
-		(size 1)
-		(drill 0.4)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "GND")
-		(uuid "00000000-0000-0000-0000-0000624ec933")
-	)
-	(via
-		(at 108.25 174.05)
-		(size 1)
-		(drill 0.4)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "GND")
-		(uuid "00000000-0000-0000-0000-0000624ec933")
-	)
-	(via
-		(at 148.3 174.1)
-		(size 1)
-		(drill 0.4)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "GND")
-		(uuid "00000000-0000-0000-0000-0000624ec933")
-	)
-	(via
 		(at 188.25 174.1)
 		(size 1)
 		(drill 0.4)
@@ -29977,6 +32551,60 @@
 	)
 	(via
 		(at 208.3 174.15)
+		(size 1)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
+		(uuid "00000000-0000-0000-0000-0000624ec933")
+	)
+	(via
+		(at 88.2 174.1)
+		(size 1)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
+		(uuid "00000000-0000-0000-0000-0000624ec933")
+	)
+	(via
+		(at 108.25 174.05)
+		(size 1)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
+		(uuid "00000000-0000-0000-0000-0000624ec933")
+	)
+	(via
+		(at 148.3 174.1)
 		(size 1)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")

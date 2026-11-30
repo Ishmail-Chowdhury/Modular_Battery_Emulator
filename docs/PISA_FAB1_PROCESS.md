@@ -19,7 +19,7 @@ Use 1.60 mm two-layer FR-4, 1 oz copper, ENIG. Quote the finished diameters belo
 | M1, T1 | 80 + 34 | 1.016 ± 0.050 mm, 0.966–1.066 mm | Inside TE drawing 5530843 finished range 0.940–1.092 mm. The 1.65 mm lands give 0.292 mm minimum nominal-edge annulus at the upper diameter before drill-position error. |
 | J1–J4, J6/J7, J9–J12 | 20 | 1.25 ± 0.05 mm, 1.20–1.30 mm | Centers the KEFA drawing hole range. |
 | C1–C8 | 304 | 1.10 mm inherited CAD | Drawing-dependent. Obtain a readable copy of TE drawing 1761426 B1, confirm the solder-tail/retention hole requirements and gauge a mating sample before release. The SEC II family figure lists 1.02 ± 0.08 mm for typical solder contacts. It does not establish this mixed-signal/power connector's specific retention dimensions. |
-| J5/J8/J13–J15 | 80 land pairs | 1.20 mm CAD, request 1.15–1.25 mm | Engineering tolerance for XY308-2.54-8P. Fit the y = 5.08 mm local row only. Verify tail fit and solder fill. |
+| J5/J8/J13–J15 | 80 holes in 40 land pairs | 1.20 mm CAD, request 1.15–1.25 mm | Engineering tolerance for XY308-2.54-8P. Fit the y = 5.08 mm local row only. Verify tail fit and solder fill. |
 
 The specified ±0.05 mm soldered holes exceed JLC's published standard tolerance capability. Require a written quote covering these dimensions or use a process that can meet them. JLC's listed ±0.05 mm press-fit option has layer/finish restrictions. [JLC finished-hole tolerances](https://jlcpcb.com/capabilities/Capab) · [TE drawing 5530843](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocFormat=pdf&DocLang=English&DocNm=5530843&DocType=Customer+Drawing&PartCntxt=2-5530843-0) · [Connector references and drawings](BACKPLANE_SCHEMATIC_REVIEW_2026_11_10.md)
 

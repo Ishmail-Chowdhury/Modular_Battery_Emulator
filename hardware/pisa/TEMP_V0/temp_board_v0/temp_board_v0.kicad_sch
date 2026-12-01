@@ -12585,7 +12585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Temp:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder_NoPaste"
 			(at 41.402 88.265 90)
 			(hide yes)
 			(show_name no)
@@ -12756,7 +12756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Temp:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder_NoPaste"
 			(at 52.832 98.425 90)
 			(hide yes)
 			(show_name no)
@@ -12851,7 +12851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Temp:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder_NoPaste"
 			(at 148.717 36.195 90)
 			(hide yes)
 			(show_name no)
@@ -17365,7 +17365,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Temp:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder_NoPaste"
 			(at 160.655 155.067 90)
 			(hide yes)
 			(show_name no)
@@ -17717,7 +17717,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Temp:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder_NoPaste"
 			(at 184.15 155.702 90)
 			(hide yes)
 			(show_name no)
@@ -17911,7 +17911,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Temp:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder_NoPaste"
 			(at 207.01 155.702 90)
 			(hide yes)
 			(show_name no)

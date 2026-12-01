@@ -1,0 +1,15 @@
+(version 1)
+
+# JLC one-ounce process screen only, no source exceptions waived.
+(rule "JLC soldered PTH annulus"
+ (condition "A.Pad_Type == 'Through-hole'")
+ (constraint annular_width (min 0.18mm)))
+(rule "JLC PTH hole to copper"
+ (condition "A.Pad_Type == 'Through-hole'")
+ (constraint hole_clearance (min 0.28mm)))
+(rule "JLC soldered pad hole spacing"
+ (condition "A.Pad_Type == 'Through-hole' && B.Pad_Type == 'Through-hole'")
+ (constraint hole_to_hole (min 0.45mm)))
+(rule "JLC different-net SMD lands"
+ (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
+ (constraint clearance (min 0.15mm)))

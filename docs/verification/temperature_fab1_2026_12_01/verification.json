@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-01",
+  "baseline_commit": "72f7304704bcf4f3080f133bdf89dd9bc63b3833",
+  "baseline_board_sha256": "91dd5a310a59f0765c47ef28ca2a6f000374550e2fbc8a8f1dc5f74ab0347085",
+  "pcb_sha256": "9844aba0c62795ff573ac6af3e6b55769a74e3ed0cdafaac0c43bc35bcc38e33",
+  "schematic_sha256": "445c9936d8fc31a1b64d8c5ecd31d79dc2415558d7cfe2eafad10f874e68780e",
+  "tested_backplane_commit": "93677df2ac7b3de30006693dbde2ca89e6ff058b",
+  "native_erc": {
+    "warning": 235
+  },
+  "native_drc": {
+    "warning": 53
+  },
+  "process_drc_warnings": {
+    "missing_courtyard": 4,
+    "lib_footprint_mismatch": 53
+  },
+  "process_drc_errors": 0,
+  "parity_issues": 0,
+  "unconnected_items": 0,
+  "connected_pins": 215,
+  "matched_drills": 159,
+  "drill_max_error_mm": 8e-05,
+  "outline_bounds_mm": [
+    [
+      24.975,
+      -136.215
+    ],
+    [
+      125.025,
+      -24.975
+    ]
+  ],
+  "gerber_parser_advisories": [
+    "Aperture definition using macro RoundRect has more parameters than the macro uses.",
+    "G90 header statement found after end of header"
+  ],
+  "fitted_mpn_and_code_match_prior_population": true,
+  "fitted": 34,
+  "smt_placement_count": 32,
+  "hand_fit": [
+    "C2",
+    "U3"
+  ],
+  "dnp": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "R10",
+    "R11",
+    "R17",
+    "R19",
+    "R3",
+    "R5"
+  ],
+  "paste_removed": {
+    "edge_contacts": 34,
+    "dnp_pads": 12
+  },
+  "pcb_outline_copper_pad_routes_and_holes_preserved": true,
+  "edge_window_and_copper_geometry": {
+    "F.Cu": {
+      "contact_count": 17,
+      "minimum_pad_to_pad_mm": 0.89,
+      "straight_edge_to_copper_mm": 1.5322,
+      "copper_off_contacts_inside_candidate_window_mm2": 0.0
+    },
+    "B.Cu": {
+      "contact_count": 17,
+      "minimum_pad_to_pad_mm": 0.89,
+      "straight_edge_to_copper_mm": 1.535,
+      "copper_off_contacts_inside_candidate_window_mm2": 0.0
+    }
+  },
+  "T1_to_M1": {
+    "MISO": [
+      22,
+      34
+    ],
+    "MOSI": [
+      24,
+      36
+    ],
+    "SCLK": [
+      26,
+      38
+    ],
+    "ADC_CS": [
+      34,
+      45
+    ],
+    "DAC_CS": [
+      33,
+      47
+    ],
+    "EOC": [
+      31,
+      43
+    ],
+    "+3V3": [
+      27,
+      39
+    ],
+    "GNDS": [
+      28,
+      40
+    ],
+    "+48V": [
+      17,
+      1
+    ],
+    "GNDPWR": [
+      18,
+      2
+    ]
+  },
+  "t1_output_paths_checked": 8,
+  "prototype_fabrication_released": false,
+  "repository_layout_regression": {
+    "readback_channels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "readback_link": "R20 fitted, U7.22 -> T1.22 -> M1.34",
+    "no_rules_newly_disabled": true,
+    "pcb_sha256": "9844aba0c62795ff573ac6af3e6b55769a74e3ed0cdafaac0c43bc35bcc38e33"
+  },
+  "fabrication_artifact_sha256": {
+    "CAM_NOTES.md": "81d94ced66a79893864f68b87e8bba036e797b521d771be8e8cb28d3e4e6a78f",
+    "Temperature_FAB1_Card_Edge.svg": "48e31de54d71afed4c29804e841e606c054205f47b0b930da006cef7419af974",
+    "Temperature_FAB1_Front_Paste.gtp": "5fb8e305c47b87410be4edf048bfd0f1b5dcf8874f0eae828c186de8c0b948ae",
+    "Temperature_FAB1_Gerbers_CAM_REVIEW.zip": "544223523cf5e263d25831cefe72b243b60a2ab18fdb9e7a0887aead6edf016e",
+    "Temperature_FAB1_Hand_Fit.csv": "743520b0179d9232a8b40cb84d2e4342dc492b4b13c2fd00fc3e8447457f6b68",
+    "Temperature_FAB1_SMT_BOM.csv": "a6d360ee99d94786c1f0e0179cbe50298e12bafed4987dfe85aa64b5428c2c2b",
+    "Temperature_FAB1_SMT_CPL.csv": "0542f7d01e077c16859ac08a5199a5a5a1f3f4c78941b98b3e695c2ed9c46bcc"
+  }
+}

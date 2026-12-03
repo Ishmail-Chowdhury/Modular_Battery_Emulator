@@ -1,0 +1,6 @@
+2026-12-02  JLCPCB first-article sourcing review
+- Preserved Pisa source 9f73e24a5a4f92c461cbceb467a1a7ed61d5142f and the three prior FAB1 exports.
+- CVE D1 uses LM4050AIM3X-2.5/NOPB (C2156938) in the schematic and PCB. Corrected the project-relative symbol-cache path.
+- Backplane U8 uses the already specified SN74CB3Q3251PWR and now carries the matching C2869261 catalog code. Retained the exact through-hole connector specifications and documented stock and sourcing options.
+- Reused the backplane TE T1 STEP model for the temperature card's inherited model link. Retained the temperature circuit and fitted population.
+- Regenerated all three review packages. Checked ERC, DRC, connected-pin membership, plots, drill files, SMT placement, hand-fit split and ZIP manifests. Existing CAM and first-article test conditions remain open.

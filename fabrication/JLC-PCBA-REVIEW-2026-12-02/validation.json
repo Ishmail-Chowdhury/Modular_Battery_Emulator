@@ -1,0 +1,70 @@
+{
+  "cve": {
+    "baseline": "9f73e24a5a4f92c461cbceb467a1a7ed61d5142f",
+    "fabrication_released": false,
+    "fitted": 84,
+    "smt": 73,
+    "hand_fit": 11,
+    "independently_matched_pins": 360,
+    "erc": {
+      "warning": 679
+    },
+    "drc": {
+      "warning": 129
+    },
+    "parity": {
+      "warning": 92
+    },
+    "unrouted": 0,
+    "jlc_process": {
+      "warning": 194
+    },
+    "cam_exports_matching_prior_geometry": 11,
+    "native_placement_rows_match_prior": true,
+    "archive_sha256": "3392549ae72e84a54ddb37ca10ff032e6e2919c51435d057920e52fa30c7e7f0"
+  },
+  "backplane": {
+    "baseline": "9f73e24a5a4f92c461cbceb467a1a7ed61d5142f",
+    "fabrication_released": false,
+    "fitted": 49,
+    "smt": 24,
+    "hand_fit": 25,
+    "independently_matched_pins": 538,
+    "erc": {
+      "warning": 351
+    },
+    "drc": {
+      "warning": 126
+    },
+    "parity": {},
+    "unrouted": 0,
+    "jlc_process": {
+      "warning": 154
+    },
+    "cam_exports_matching_prior_geometry": 11,
+    "native_placement_rows_match_prior": true,
+    "archive_sha256": "e7fb1506699d5f8b9579095d846994f59c0c15c818bfaacbb42824859a8a5208"
+  },
+  "temperature": {
+    "baseline": "9f73e24a5a4f92c461cbceb467a1a7ed61d5142f",
+    "fabrication_released": false,
+    "fitted": 34,
+    "smt": 32,
+    "hand_fit": 2,
+    "independently_matched_pins": 215,
+    "erc": {
+      "warning": 235
+    },
+    "drc": {
+      "warning": 53
+    },
+    "parity": {},
+    "unrouted": 0,
+    "jlc_process": {
+      "warning": 57
+    },
+    "cam_exports_matching_prior_geometry": 10,
+    "native_placement_rows_match_prior": true,
+    "archive_sha256": "e36579378574ed29ba20b58020d4357875f7003ba7a1441cd86ac1ba0d543031"
+  }
+}

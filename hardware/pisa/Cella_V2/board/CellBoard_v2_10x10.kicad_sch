@@ -8861,7 +8861,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tl4050c.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm4050-n.pdf"
 			(at 173.355 42.545 0)
 			(hide yes)
 			(show_name no)
@@ -8893,7 +8893,7 @@
 				)
 			)
 		)
-		(property "PN" "TL4050A25IDBZT"
+		(property "PN" "LM4050AIM3X-2.5/NOPB"
 			(at 173.355 42.545 0)
 			(hide yes)
 			(show_name no)
@@ -8904,7 +8904,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2157047"
+		(property "JLCPCB" "C2156938"
 			(at 173.355 42.545 0)
 			(hide yes)
 			(show_name no)

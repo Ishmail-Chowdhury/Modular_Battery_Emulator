@@ -6,5 +6,5 @@
 	(lib (name "Project_Emulatore_Connettori") (type "Legacy") (uri "${KIPRJMOD}/Project_Emulatore_Connettori.lib") (options "") (descr ""))
 	(lib (name "CellBoard_v2_10x10-rescue") (type "Legacy") (uri "${KIPRJMOD}/CellBoard_v2_10x10-rescue.lib") (options "") (descr ""))
 	(lib (name "loghi") (type "Legacy") (uri "${KIPRJMOD}/Loghi/loghi.lib") (options "") (descr ""))
-	(lib (name "CellBoard_v2_10x10-cache") (type "Legacy") (uri "C:/Users/ishma/Modular_Battery_Emulator/hardware/pisa/Cella_V2/board/CellBoard_v2_10x10-cache.lib") (options "") (descr "Legacy project cache library"))
+	(lib (name "CellBoard_v2_10x10-cache") (type "Legacy") (uri "${KIPRJMOD}/CellBoard_v2_10x10-cache.lib") (options "") (descr "Legacy project cache library"))
 )
